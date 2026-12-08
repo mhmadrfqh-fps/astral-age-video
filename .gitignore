@@ -1,0 +1,4 @@
+still-*.png
+__pycache__/
+*.pyc
+audio.wav
